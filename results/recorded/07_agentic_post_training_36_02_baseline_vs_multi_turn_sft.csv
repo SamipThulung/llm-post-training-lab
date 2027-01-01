@@ -1,0 +1,15 @@
+Index,Single-turn SFT,Multi-turn SFT,Change
+num_samples,64.000000,64.000000,0.000000
+diagnostic_accuracy,0.375000,0.437500,0.062500
+macro_f1,0.285714,0.366288,0.080574
+termination_rate,1.000000,1.000000,0.000000
+truncation_rate,0.000000,0.000000,0.000000
+tool_usage_rate,0.000000,1.000000,1.000000
+all_tools_rate,0.000000,1.000000,1.000000
+mean_tool_calls,0.000000,6.000000,6.000000
+mean_unique_tools,0.000000,6.000000,6.000000
+mean_repeated_tools,0.000000,0.000000,0.000000
+invalid_action_rate,0.000000,0.000000,0.000000
+mean_turns,1.000000,7.000000,6.000000
+mean_action_tokens,7.000000,63.000000,56.000000
+evaluation_time_seconds,35.966093,326.482528,290.516436

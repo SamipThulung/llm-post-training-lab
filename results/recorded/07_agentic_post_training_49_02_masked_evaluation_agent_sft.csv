@@ -1,0 +1,15 @@
+Index,value
+num_samples,64.000000
+diagnostic_accuracy,0.375000
+macro_f1,0.286364
+termination_rate,1.000000
+truncation_rate,0.000000
+tool_usage_rate,1.000000
+all_tools_rate,1.000000
+mean_tool_calls,6.000000
+mean_unique_tools,6.000000
+mean_repeated_tools,0.000000
+invalid_action_rate,0.000000
+mean_turns,7.000000
+mean_action_tokens,63.000000
+evaluation_time_seconds,338.604986

@@ -1,0 +1,7 @@
+Index,before,after,both_correct,both_incorrect,improved,regressed,net_improvement,changed_predictions,mcnemar_exact_p_value
+0,baseline,hard_2160,33,79,113,15,98,204,8.930153e-20
+1,baseline,kd_2160,34,61,131,14,117,204,5.460281e-25
+2,hard_2160,kd_2160,137,66,28,9,19,97,2.563208e-03
+3,hard_1620,kd_1620,146,62,20,12,8,52,2.153271e-01
+4,hard_1620,hard_2160,123,59,23,35,-12,106,1.480058e-01
+5,kd_1620,kd_2160,130,39,35,36,-1,106,1.000000e+00

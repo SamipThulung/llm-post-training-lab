@@ -1,0 +1,12 @@
+model,teacher,hard,kd
+accuracy,0.952546,0.887731,0.879630
+accuracy_ci95_lower,0.936257,0.864941,0.856235
+accuracy_ci95_upper,0.964829,0.907089,0.899663
+mean_confidence,0.956904,0.911923,0.916997
+aggregate_overconfidence,0.004358,0.024192,0.037368
+mean_correct_confidence,0.969408,0.946731,0.950009
+mean_incorrect_confidence,0.705918,0.636692,0.675756
+high_confidence_errors,3.000000,11.000000,14.000000
+ece_10_bins,0.013184,0.028540,0.037368
+brier_score,0.069631,0.150289,0.164476
+negative_log_likelihood,0.130230,0.284431,0.293967

@@ -1,0 +1,11 @@
+model,hard,kd
+validation_accuracy,0.920833,0.920833
+test_accuracy,0.887731,0.879630
+test_macro_f1,0.888185,0.879141
+correct_predictions,767.000000,760.000000
+teacher_agreement,0.891204,0.876157
+hard_loss,0.284431,0.293967
+kd_loss,0.773446,0.546302
+mean_confidence,0.911923,0.916997
+samples_per_second,11.251408,11.284183
+peak_memory_gib,4.014073,4.014073

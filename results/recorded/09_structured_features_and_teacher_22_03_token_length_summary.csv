@@ -1,0 +1,3 @@
+Index,dataset,num_samples,min_tokens,max_tokens,mean_tokens,median_tokens,p95_tokens,total_tokens
+0,train,2160,918,986,952.888889,953.0,972.0,2058240
+1,validation,240,929,987,953.358333,952.5,974.0,228806

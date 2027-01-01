@@ -1,0 +1,11 @@
+Index,value
+model,logistic_regression
+num_samples,864
+num_features,64
+correct_predictions,823
+accuracy,0.952546
+macro_f1,0.952744
+feature_overlap,0
+extraction_time_seconds,14.839586
+inference_time_seconds,0.005422
+inference_ms_per_sample,0.006276

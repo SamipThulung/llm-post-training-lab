@@ -1,0 +1,5 @@
+Epoch 6 | SFT loss: 0.0299 | Class loss: 0.2094 | Format loss: 0.0000 | Accuracy: 87.50% | Unique predictions: 7
+Epoch 7 | SFT loss: 0.0157 | Class loss: 0.1099 | Format loss: 0.0000 | Accuracy: 100.00% | Unique predictions: 8
+Epoch 8 | SFT loss: 0.0004 | Class loss: 0.0026 | Format loss: 0.0000 | Accuracy: 100.00% | Unique predictions: 8
+Epoch 9 | SFT loss: 0.0121 | Class loss: 0.0847 | Format loss: 0.0000 | Accuracy: 100.00% | Unique predictions: 8
+Epoch 10 | SFT loss: 0.0000 | Class loss: 0.0001 | Format loss: 0.0000 | Accuracy: 100.00% | Unique predictions: 8

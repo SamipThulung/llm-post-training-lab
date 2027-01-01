@@ -1,0 +1,11 @@
+=== CONSTANT FEATURES ===
+['coverage__total_samples', 'neighbor__total_samples', 'handover__valid_transition_pairs', 'handover__valid_pci_samples', 'handover__total_samples', 'pci__valid_comparison_samples', 'pci__total_samples', 'speed__valid_speed_samples', 'speed__total_samples', 'resource__valid_rb_samples', 'resource__total_samples']
+
+=== FEATURE DATASET ===
+Training shape: (2160, 64)
+Validation shape: (240, 64)
+Training missing fraction: 0.07016059027777777
+Validation missing fraction: 0.06809895833333333
+Extraction time (seconds): 39.752837570384145
+
+=== TOP MISSING FEATURES ===

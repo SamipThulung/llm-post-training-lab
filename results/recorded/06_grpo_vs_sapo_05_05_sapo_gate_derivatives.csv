@@ -1,0 +1,5 @@
+Index,policy_update,mean_gate_derivative,min_gate_derivative
+0,1,1.000000,1.000000
+1,2,0.999854,0.995924
+2,3,0.999610,0.992810
+3,4,0.998735,0.970031

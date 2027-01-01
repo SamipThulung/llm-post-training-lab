@@ -1,0 +1,70 @@
+=== DATASET DISTRIBUTION ===
+answer
+C1    10
+C2    10
+C3    10
+C4    10
+C5    10
+C6    10
+C7    10
+C8    10
+Name: count, dtype: int64
+Generated 16/640 rollouts
+Generated 32/640 rollouts
+Generated 48/640 rollouts
+Generated 64/640 rollouts
+Generated 80/640 rollouts
+Generated 96/640 rollouts
+Generated 112/640 rollouts
+Generated 128/640 rollouts
+Generated 144/640 rollouts
+Generated 160/640 rollouts
+Generated 176/640 rollouts
+Generated 192/640 rollouts
+Generated 208/640 rollouts
+Generated 224/640 rollouts
+Generated 240/640 rollouts
+Generated 256/640 rollouts
+Generated 272/640 rollouts
+Generated 288/640 rollouts
+Generated 304/640 rollouts
+Generated 320/640 rollouts
+Generated 336/640 rollouts
+Generated 352/640 rollouts
+Generated 368/640 rollouts
+Generated 384/640 rollouts
+Generated 400/640 rollouts
+Generated 416/640 rollouts
+Generated 432/640 rollouts
+Generated 448/640 rollouts
+Generated 464/640 rollouts
+Generated 480/640 rollouts
+Generated 496/640 rollouts
+Generated 512/640 rollouts
+Generated 528/640 rollouts
+Generated 544/640 rollouts
+Generated 560/640 rollouts
+Generated 576/640 rollouts
+Generated 592/640 rollouts
+Generated 608/640 rollouts
+Generated 624/640 rollouts
+Generated 640/640 rollouts
+
+=== RL READINESS METRICS ===
+num_prompts: 80
+num_rollouts: 640
+diagnostic_accuracy: 0.3796875
+strict_accuracy: 0.3796875
+format_accuracy: 0.9984375
+mean_reward: 0.4795312599744648
+strict_pass_at_8: 0.8125
+mean_completion_length: 7.0
+mixed_groups: 45
+all_correct_groups: 20
+all_incorrect_groups: 15
+nonzero_reward_variance_groups: 46
+format_only_variation_groups: 1
+elapsed_seconds: 176.26700248988345
+mixed_group_rate: 0.5625
+
+=== PER-CLASS READINESS ===

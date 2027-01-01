@@ -1,0 +1,8 @@
+checkpoint,SFT_reference,GRPO_step_100
+num_samples,177.000000,177.000000
+conditional_accuracy,0.186441,0.192090
+mean_correct_probability,0.170507,0.170974
+conditional_cross_entropy,1.787290,1.859454
+global_cross_entropy,1.787496,1.857205
+input_information_gain,0.000206,-0.002249
+mean_C1_C6_probability_mass,0.992899,0.999112

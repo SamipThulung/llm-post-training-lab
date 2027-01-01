@@ -1,0 +1,6 @@
+global_step  diagnostic_accuracy  strict_accuracy  macro_f1  format_accuracy  mean_reward  num_predicted_classes  dominant_prediction_fraction
+           0             0.395833         0.395833  0.288278              1.0     0.495833                      4                      0.733333
+          25             0.370833         0.370833  0.282020              1.0     0.470833                      3                      0.737500
+          50             0.370833         0.370833  0.282020              1.0     0.470833                      3                      0.737500
+          75             0.400000         0.400000  0.301505              1.0     0.500000                      5                      0.679167
+         100             0.395833         0.395833  0.289216              1.0     0.495833                      4                      0.712500

@@ -1,0 +1,19 @@
+ground_truth original_prediction reversed_prediction  original_reward  reversed_reward
+          C1                  C8                  C8              0.1              0.1
+          C2                  C8                  C8              0.1              0.1
+          C3                  C8                  C8              0.1              0.1
+          C4                  C8                  C8              0.1              0.1
+          C5                  C8                  C8              0.1              0.1
+          C6                  C8                  C8              0.1              0.1
+          C7                  C8                  C8              0.1              0.1
+          C8                  C8                  C8              1.1              1.1
+
+Original prediction distribution:
+predicted_answer
+C8    8
+Name: count, dtype: int64
+
+Reversed prediction distribution:
+predicted_answer
+C8    8
+Name: count, dtype: int64

@@ -1,0 +1,5 @@
+stage,agent_sft,agent_grpo
+both_correct,24,22
+both_incorrect,36,40
+improved_after_masking,0,0
+regressed_after_masking,4,2

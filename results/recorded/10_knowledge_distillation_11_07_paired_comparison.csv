@@ -1,0 +1,7 @@
+Index,value
+both_correct,203.0
+both_incorrect,15.0
+hard_only_correct,11.0
+kd_only_correct,11.0
+prediction_disagreements,27.0
+mcnemar_exact_p_value,1.0

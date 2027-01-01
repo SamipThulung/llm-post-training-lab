@@ -1,0 +1,6 @@
+Index,checkpoint,both_correct,teacher_only_correct,student_only_correct,both_incorrect,accuracy_when_teacher_correct,accuracy_when_teacher_wrong
+0,baseline,48,186,0,6,0.205128,0.000000
+1,hard_1620,158,76,0,6,0.675214,0.000000
+2,hard_2160,146,88,0,6,0.623932,0.000000
+3,kd_1620,164,70,2,4,0.700855,0.333333
+4,kd_2160,164,70,1,5,0.700855,0.166667

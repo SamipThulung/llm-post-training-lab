@@ -1,0 +1,4 @@
+Index,model,original_max_sum_deviation,normalized_max_sum_deviation,original_nll,normalized_nll,nll_difference,predictions_unchanged
+0,teacher,4.440892e-16,2.220446e-16,0.130230,0.130230,0.000000e+00,True
+1,hard,1.751519e-07,2.220446e-16,0.284431,0.284431,2.938847e-09,True
+2,kd,1.717035e-07,2.220446e-16,0.293967,0.293967,7.318038e-10,True

@@ -1,0 +1,10 @@
+Index,base_model,sft_epoch_03,difference
+diagnostic_accuracy,0.116667,0.395833,0.279167
+strict_accuracy,0.083333,0.395833,0.312500
+format_accuracy,0.750000,1.000000,0.250000
+mean_reward,0.158333,0.495833,0.337500
+macro_f1,0.026100,0.288278,0.262178
+mean_completion_length,81.366700,7.000000,-74.366700
+truncation_rate,0.000000,0.000000,0.000000
+unique_predicted_classes,1.000000,4.000000,3.000000
+dominant_prediction_rate,1.000000,0.733333,-0.266667

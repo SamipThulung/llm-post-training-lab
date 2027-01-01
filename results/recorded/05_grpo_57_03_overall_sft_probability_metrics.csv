@@ -1,0 +1,16 @@
+Index,SFT_reference
+teacher_forced_correct,0.400000
+restricted_correct,0.400000
+top_1_correct,0.400000
+top_2_correct,0.525000
+top_3_correct,0.625000
+full_correct_class_probability,0.386827
+correct_class_probability,0.386891
+correct_class_rank,2.758333
+full_cross_entropy,1.324207
+restricted_cross_entropy,1.323861
+class_probability_mass,0.999654
+class_entropy,1.331814
+logit_margin,2.282812
+sft_loss,0.189174
+format_loss,0.000001

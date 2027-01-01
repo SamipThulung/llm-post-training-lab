@@ -1,0 +1,4 @@
+Total parameters: 1,738,007,552
+Trainable parameters: 17,432,576
+Frozen parameters: 1,720,574,976
+Trainable percentage: 1.0030207279559622

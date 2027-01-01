@@ -1,0 +1,24 @@
+=== SFT AUTOREGRESSIVE METRICS ===
+num_samples: 240
+diagnostic_accuracy: 0.395833
+strict_accuracy: 0.395833
+format_accuracy: 1.000000
+mean_reward: 0.495833
+mean_completion_length: 7.000000
+truncation_rate: 0.000000
+elapsed_seconds: 92.147119
+samples_per_second: 2.604531
+macro_f1: 0.288278
+peak_vram_gib: 6.457868
+unique_predicted_classes: 4
+dominant_prediction_rate: 0.733333
+
+=== PREDICTION DISTRIBUTION ===
+predicted_answer
+C3    176
+C7     35
+C8     28
+C2      1
+Name: count, dtype: int64
+
+=== CONFUSION MATRIX ===

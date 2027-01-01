@@ -1,0 +1,13 @@
+stage,agent_sft,agent_grpo
+normal_accuracy,0.437500,0.375000
+masked_accuracy,0.375000,0.343750
+accuracy_drop,0.062500,0.031250
+normal_macro_f1,0.366288,0.285714
+masked_macro_f1,0.286364,0.277778
+prediction_agreement,0.828125,0.968750
+prediction_changes,11.000000,2.000000
+tool_sequence_agreement,1.000000,1.000000
+normal_mean_tool_calls,6.000000,6.000000
+masked_mean_tool_calls,6.000000,6.000000
+masked_termination_rate,1.000000,1.000000
+masked_invalid_action_rate,0.000000,0.000000

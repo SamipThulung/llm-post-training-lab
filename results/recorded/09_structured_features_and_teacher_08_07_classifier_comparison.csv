@@ -1,0 +1,4 @@
+model,train_accuracy,val_accuracy,generalization_gap,val_macro_f1,correct_predictions,training_time_seconds
+logistic_regression,0.975926,0.975000,0.000926,0.973577,234,0.369946
+catboost,1.000000,0.970833,0.029167,0.969326,233,13.151862
+random_forest,1.000000,0.954167,0.045833,0.951630,229,0.901680

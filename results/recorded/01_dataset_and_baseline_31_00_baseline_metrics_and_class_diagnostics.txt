@@ -1,0 +1,61 @@
+=== BASELINE METRICS ===
+num_samples              : 240.0000
+diagnostic_accuracy      : 0.1167
+strict_accuracy          : 0.0833
+format_accuracy          : 0.7500
+mean_reward              : 0.1583
+mean_completion_length   : 81.3667
+truncation_rate          : 0.0000
+elapsed_seconds          : 248.3407
+samples_per_second       : 0.9664
+
+=== PER-CLASS PERFORMANCE ===
+              samples  correct  accuracy  strict_accuracy  format_accuracy  mean_reward  mean_tokens  truncation_rate
+ground_truth                                                                                                         
+C1                 26        0       0.0           0.0000           0.7308       0.0731      78.9615              0.0
+C2                 32        0       0.0           0.0000           0.7188       0.0719      84.6250              0.0
+C3                 33        0       0.0           0.0000           0.7879       0.0788      76.4545              0.0
+C4                 28        0       0.0           0.0000           0.7500       0.0750      87.3571              0.0
+C5                 35        0       0.0           0.0000           0.9143       0.0914      74.1714              0.0
+C6                 23        0       0.0           0.0000           0.6957       0.0696      78.1739              0.0
+C7                 35        0       0.0           0.0000           0.6571       0.0657      88.1429              0.0
+C8                 28       28       1.0           0.7143           0.7143       0.7857      82.8214              0.0
+
+=== PREDICTION DISTRIBUTION ===
+predicted_answer
+C8    240
+Name: count, dtype: int64
+
+=== CONFUSION MATRIX ===
+predicted_answer  C8
+ground_truth        
+C1                26
+C2                32
+C3                33
+C4                28
+C5                35
+C6                23
+C7                35
+C8                28
+
+=== COMPLETION LENGTH STATISTICS ===
+count    240.000000
+mean      81.366667
+std       40.186372
+min        7.000000
+25%       58.000000
+50%       77.000000
+75%      105.000000
+max      237.000000
+Name: completion_length, dtype: float64
+
+=== REWARD DISTRIBUTION ===
+reward
+0.0     60
+0.1    160
+1.1     20
+Name: count, dtype: int64
+
+Train-validation overlap: 0
+Train-test overlap: 0
+Validation-test overlap: 0

@@ -1,0 +1,7 @@
+model,hard,kd
+teacher_correct_student_correct,751.000000,741.000000
+teacher_correct_student_wrong,72.000000,82.000000
+teacher_wrong_student_correct,16.000000,19.000000
+both_wrong,25.000000,22.000000
+teacher_correct_retention,0.912515,0.900365
+prediction_agreement,0.891204,0.876157

@@ -1,0 +1,157 @@
+notebook,source_notebook,source_cell_zero_based,source_output_zero_based,label,path,data_rows,columns,note
+01_dataset_and_baseline,BaselineEvaluation.ipynb,18,0,Dataset split sizes,results/recorded/01_dataset_and_baseline_18_00_dataset_split_sizes.txt,0,0,"recorded text, progress/debug omitted"
+01_dataset_and_baseline,BaselineEvaluation.ipynb,19,0,Class distribution (%),results/recorded/01_dataset_and_baseline_19_00_class_distribution.txt,0,0,"recorded text, progress/debug omitted"
+01_dataset_and_baseline,BaselineEvaluation.ipynb,31,0,Baseline metrics and class diagnostics,results/recorded/01_dataset_and_baseline_31_00_baseline_metrics_and_class_diagnostics.txt,0,0,"recorded text, progress/debug omitted"
+01_dataset_and_baseline,BaselineEvaluation.ipynb,41,0,Option reversal and predictions,results/recorded/01_dataset_and_baseline_41_00_option_reversal_and_predictions.txt,0,0,"recorded text, progress/debug omitted"
+01_dataset_and_baseline,BaselineEvaluation.ipynb,43,0,Rollout reward and prediction distribution,results/recorded/01_dataset_and_baseline_43_00_rollout_reward_and_prediction_distribution.txt,0,0,"recorded text, progress/debug omitted"
+02_sft_pilot,SFT.ipynb,83,0,Parameter budget,results/recorded/02_sft_pilot_83_00_parameter_budget.txt,0,0,"recorded text, progress/debug omitted"
+02_sft_pilot,SFT.ipynb,35,0,Epochs 0–5 — training-subset metrics,results/recorded/02_sft_pilot_35_00_epochs_0_5_training_subset_metrics.csv,6,9,displayed values
+02_sft_pilot,SFT.ipynb,34,0,Later epochs — training-subset metrics,results/recorded/02_sft_pilot_34_00_later_epochs_training_subset_metrics.txt,0,0,"recorded text, progress/debug omitted"
+02_sft_pilot,SFT.ipynb,51,0,Greedy generation metrics on training examples,results/recorded/02_sft_pilot_51_00_greedy_generation_metrics_on_training_examples.txt,0,0,"recorded text, progress/debug omitted"
+03_supervised_fine_tuning,Untitled.ipynb,16,13,Complete SFT epoch history,results/recorded/03_supervised_fine_tuning_16_13_complete_sft_epoch_history.csv,3,17,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,16,1,Epoch 1 restricted confusion,results/recorded/03_supervised_fine_tuning_16_01_epoch_1_restricted_confusion.csv,8,9,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,16,5,Epoch 2 restricted confusion,results/recorded/03_supervised_fine_tuning_16_05_epoch_2_restricted_confusion.csv,8,9,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,16,9,Epoch 3 restricted confusion,results/recorded/03_supervised_fine_tuning_16_09_epoch_3_restricted_confusion.csv,8,9,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,17,0,Autoregressive evaluation summary,results/recorded/03_supervised_fine_tuning_17_00_autoregressive_evaluation_summary.txt,0,0,"recorded text, progress/debug omitted"
+03_supervised_fine_tuning,Untitled.ipynb,17,1,Confusion matrix,results/recorded/03_supervised_fine_tuning_17_01_confusion_matrix.csv,8,10,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,17,3,Per-class accuracy,results/recorded/03_supervised_fine_tuning_17_03_per_class_accuracy.csv,8,4,displayed values
+03_supervised_fine_tuning,Untitled.ipynb,17,5,Completion lengths,results/recorded/03_supervised_fine_tuning_17_05_completion_lengths.txt,0,0,"recorded text, progress/debug omitted"
+03_supervised_fine_tuning,Untitled.ipynb,17,7,Base model versus SFT,results/recorded/03_supervised_fine_tuning_17_07_base_model_versus_sft.csv,9,4,displayed values
+04_rl_readiness,readiness.ipynb,2,0,Readiness metrics,results/recorded/04_rl_readiness_02_00_readiness_metrics.txt,0,0,"recorded text, progress/debug omitted"
+04_rl_readiness,readiness.ipynb,2,1,Per-class readiness,results/recorded/04_rl_readiness_02_01_per_class_readiness.csv,8,13,displayed values
+04_rl_readiness,readiness.ipynb,2,3,Group distribution,results/recorded/04_rl_readiness_02_03_group_distribution.csv,8,4,displayed values
+04_rl_readiness,readiness.ipynb,2,5,Stochastic confusion matrix,results/recorded/04_rl_readiness_02_05_stochastic_confusion_matrix.csv,8,10,displayed values
+04_rl_readiness,readiness.ipynb,2,6,Responses per group and rewards,results/recorded/04_rl_readiness_02_06_responses_per_group_and_rewards.txt,0,0,"recorded text, progress/debug omitted"
+05_grpo,GRPO.ipynb,42,0,Greedy validation history,results/recorded/05_grpo_42_00_greedy_validation_history.txt,0,0,"recorded text, progress/debug omitted"
+05_grpo,GRPO.ipynb,43,1,PER-CLASS RECALL,results/recorded/05_grpo_43_01_per_class_recall.csv,8,6,displayed values
+05_grpo,GRPO.ipynb,43,3,PER-CLASS F1,results/recorded/05_grpo_43_03_per_class_f1.csv,8,6,displayed values
+05_grpo,GRPO.ipynb,43,5,PREDICTION DISTRIBUTION,results/recorded/05_grpo_43_05_prediction_distribution.csv,9,6,displayed values
+05_grpo,GRPO.ipynb,43,7,CORRECT PREDICTIONS PER CLASS,results/recorded/05_grpo_43_07_correct_predictions_per_class.csv,8,6,displayed values
+05_grpo,GRPO.ipynb,43,9,CORRECT PREDICTION DELTA VS SFT,results/recorded/05_grpo_43_09_correct_prediction_delta_vs_sft.csv,8,6,displayed values
+05_grpo,GRPO.ipynb,43,11,CONFUSION MATRIX: STEP 0,results/recorded/05_grpo_43_11_confusion_matrix_step_0.csv,8,10,displayed values
+05_grpo,GRPO.ipynb,43,13,CONFUSION MATRIX: STEP 75,results/recorded/05_grpo_43_13_confusion_matrix_step_75.csv,8,10,displayed values
+05_grpo,GRPO.ipynb,43,15,CONFUSION MATRIX: STEP 100,results/recorded/05_grpo_43_15_confusion_matrix_step_100.csv,8,10,displayed values
+05_grpo,GRPO.ipynb,43,17,SUBSET ACCURACY,results/recorded/05_grpo_43_17_subset_accuracy.csv,2,6,displayed values
+05_grpo,GRPO.ipynb,43,19,SUBSET CORRECT COUNTS,results/recorded/05_grpo_43_19_subset_correct_counts.csv,2,6,displayed values
+05_grpo,GRPO.ipynb,44,1,CORRECT RESPONSES PER GROUP,results/recorded/05_grpo_44_01_correct_responses_per_group.csv,9,2,displayed values
+05_grpo,GRPO.ipynb,44,3,TRAINING DYNAMICS BY WINDOW,results/recorded/05_grpo_44_03_training_dynamics_by_window.csv,12,5,displayed values
+05_grpo,GRPO.ipynb,44,5,GRADIENT NORMS BY REWARD SIGNAL,results/recorded/05_grpo_44_05_gradient_norms_by_reward_signal.csv,2,6,displayed values
+05_grpo,GRPO.ipynb,44,7,POLICY DIVERGENCE,results/recorded/05_grpo_44_07_policy_divergence.csv,8,6,displayed values
+05_grpo,GRPO.ipynb,44,9,COMPLETION BEHAVIOR,results/recorded/05_grpo_44_09_completion_behavior.csv,8,4,displayed values
+05_grpo,GRPO.ipynb,57,3,OVERALL SFT PROBABILITY METRICS,results/recorded/05_grpo_57_03_overall_sft_probability_metrics.csv,15,2,displayed values
+05_grpo,GRPO.ipynb,57,5,PER-CLASS SFT DIAGNOSTICS,results/recorded/05_grpo_57_05_per_class_sft_diagnostics.csv,8,10,displayed values
+05_grpo,GRPO.ipynb,57,7,SFT CLASS-CONDITIONAL PROBABILITY MATRIX,results/recorded/05_grpo_57_07_sft_class_conditional_probability_matrix.csv,8,9,displayed values
+05_grpo,GRPO.ipynb,57,9,SFT PREDICTION DISTRIBUTION,results/recorded/05_grpo_57_09_sft_prediction_distribution.csv,8,2,displayed values
+05_grpo,GRPO.ipynb,58,3,OVERALL COMPARISON,results/recorded/05_grpo_58_03_overall_comparison.csv,15,4,displayed values
+05_grpo,GRPO.ipynb,58,5,GRPO STEP 100 PER-CLASS METRICS,results/recorded/05_grpo_58_05_grpo_step_100_per_class_metrics.csv,8,10,displayed values
+05_grpo,GRPO.ipynb,58,7,PER-CLASS DELTA: GRPO - SFT,results/recorded/05_grpo_58_07_per_class_delta_grpo_sft.csv,8,9,displayed values
+05_grpo,GRPO.ipynb,58,9,GRPO STEP 100 PROBABILITY MATRIX,results/recorded/05_grpo_58_09_grpo_step_100_probability_matrix.csv,8,9,displayed values
+05_grpo,GRPO.ipynb,58,11,PROBABILITY MATRIX DELTA,results/recorded/05_grpo_58_11_probability_matrix_delta.csv,8,9,displayed values
+05_grpo,GRPO.ipynb,58,13,PREDICTION DISTRIBUTION COMPARISON,results/recorded/05_grpo_58_13_prediction_distribution_comparison.csv,8,3,displayed values
+05_grpo,GRPO.ipynb,59,1,PER-CLASS DISCRIMINATION,results/recorded/05_grpo_59_01_per_class_discrimination.csv,12,8,displayed values
+05_grpo,GRPO.ipynb,59,3,DISCRIMINATION SCORE COMPARISON,results/recorded/05_grpo_59_03_discrimination_score_comparison.csv,6,4,displayed values
+05_grpo,GRPO.ipynb,59,5,AUROC COMPARISON,results/recorded/05_grpo_59_05_auroc_comparison.csv,6,4,displayed values
+05_grpo,GRPO.ipynb,59,7,MACRO AUROC,results/recorded/05_grpo_59_07_macro_auroc.csv,3,2,displayed values
+05_grpo,GRPO.ipynb,59,9,C1-C6 OVERALL DISCRIMINATION,results/recorded/05_grpo_59_09_c1_c6_overall_discrimination.csv,7,3,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,3,1,GRPO update history,results/recorded/06_grpo_vs_sapo_03_01_grpo_update_history.csv,4,13,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,3,3,GRPO rollout summary,results/recorded/06_grpo_vs_sapo_03_03_grpo_rollout_summary.csv,21,2,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,5,1,SAPO update history,results/recorded/06_grpo_vs_sapo_05_01_sapo_update_history.csv,4,16,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,5,3,GRPO vs SAPO,results/recorded/06_grpo_vs_sapo_05_03_grpo_vs_sapo.csv,8,11,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,5,5,SAPO gate derivatives,results/recorded/06_grpo_vs_sapo_05_05_sapo_gate_derivatives.csv,4,4,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,5,7,Rollout comparison,results/recorded/06_grpo_vs_sapo_05_07_rollout_comparison.csv,6,3,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,6,GRPO — Experiment Summary,results/recorded/06_grpo_vs_sapo_09_06_experiment_summary.csv,30,2,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,8,GRPO — Confusion Matrix,results/recorded/06_grpo_vs_sapo_09_08_confusion_matrix.csv,8,10,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,10,GRPO — Per-Class Metrics,results/recorded/06_grpo_vs_sapo_09_10_per_class_metrics.csv,8,5,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,16,SAPO — Experiment Summary,results/recorded/06_grpo_vs_sapo_09_16_experiment_summary.csv,30,2,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,18,SAPO — Confusion Matrix,results/recorded/06_grpo_vs_sapo_09_18_confusion_matrix.csv,8,10,displayed values
+06_grpo_vs_sapo,GRPO2.ipynb,9,20,SAPO — Per-Class Metrics,results/recorded/06_grpo_vs_sapo_09_20_per_class_metrics.csv,8,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,33,1,CLASS DISTRIBUTION,results/recorded/07_agentic_post_training_33_01_class_distribution.csv,8,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,33,4,TRAINING DATASET SUMMARY,results/recorded/07_agentic_post_training_33_04_training_dataset_summary.csv,6,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,34,3,AGENT BASELINE METRICS,results/recorded/07_agentic_post_training_34_03_agent_baseline_metrics.csv,14,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,34,5,CONFUSION MATRIX,results/recorded/07_agentic_post_training_34_05_confusion_matrix.csv,8,4,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,34,7,PER-CLASS PERFORMANCE,results/recorded/07_agentic_post_training_34_07_per_class_performance.csv,8,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,36,2,BASELINE VS MULTI-TURN SFT,results/recorded/07_agentic_post_training_36_02_baseline_vs_multi_turn_sft.csv,14,4,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,36,4,CONFUSION MATRIX,results/recorded/07_agentic_post_training_36_04_confusion_matrix.csv,8,7,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,36,6,PER-CLASS PERFORMANCE,results/recorded/07_agentic_post_training_36_06_per_class_performance.csv,8,7,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,36,12,PAIRED DIAGNOSTIC OUTCOMES,results/recorded/07_agentic_post_training_36_12_paired_diagnostic_outcomes.csv,4,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,43,5,AGENTIC GRPO TRAINING SUMMARY,results/recorded/07_agentic_post_training_43_05_agentic_grpo_training_summary.csv,27,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,45,2,FINAL AGENT COMPARISON,results/recorded/07_agentic_post_training_45_02_final_agent_comparison.csv,14,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,45,4,AGENTIC GRPO CONFUSION MATRIX,results/recorded/07_agentic_post_training_45_04_agentic_grpo_confusion_matrix.csv,8,4,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,45,6,PER-CLASS ACCURACY,results/recorded/07_agentic_post_training_45_06_per_class_accuracy.csv,8,4,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,45,8,PAIRED DIAGNOSTIC OUTCOMES,results/recorded/07_agentic_post_training_45_08_paired_diagnostic_outcomes.csv,4,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,2,MASKED EVALUATION: agent_sft,results/recorded/07_agentic_post_training_49_02_masked_evaluation_agent_sft.csv,14,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,5,MASKED EVALUATION: agent_grpo,results/recorded/07_agentic_post_training_49_05_masked_evaluation_agent_grpo.csv,14,2,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,7,OBSERVATION ABLATION COMPARISON,results/recorded/07_agentic_post_training_49_07_observation_ablation_comparison.csv,12,3,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,9,PAIRED ABLATION OUTCOMES,results/recorded/07_agentic_post_training_49_09_paired_ablation_outcomes.csv,4,3,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,11,PER-CLASS ABLATION ACCURACY,results/recorded/07_agentic_post_training_49_11_per_class_ablation_accuracy.csv,8,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,13,MASKED CONFUSION MATRIX: agent_sft,results/recorded/07_agentic_post_training_49_13_masked_confusion_matrix_agent_sft.csv,8,5,displayed values
+07_agentic_post_training,agentic_post_training.ipynb,49,15,MASKED CONFUSION MATRIX: agent_grpo,results/recorded/07_agentic_post_training_49_15_masked_confusion_matrix_agent_grpo.csv,8,5,displayed values
+08_agent_sft_scaling,512.ipynb,5,1,EXPANDED DATASET,results/recorded/08_agent_sft_scaling_05_01_expanded_dataset.csv,8,4,displayed values
+08_agent_sft_scaling,512.ipynb,5,3,Split separation and expansion,results/recorded/08_agent_sft_scaling_05_03_verification.csv,6,2,displayed values
+08_agent_sft_scaling,512.ipynb,8,1,DEMONSTRATION SUMMARY,results/recorded/08_agent_sft_scaling_08_01_demonstration_summary.csv,11,2,displayed values
+08_agent_sft_scaling,512.ipynb,8,3,PER-CLASS STATISTICS,results/recorded/08_agent_sft_scaling_08_03_per_class_statistics.csv,8,5,displayed values
+08_agent_sft_scaling,512.ipynb,11,3,TRAINING SUMMARY,results/recorded/08_agent_sft_scaling_11_03_training_summary.csv,19,2,displayed values
+08_agent_sft_scaling,512.ipynb,12,2,TRAINING INTERVAL SUMMARY,results/recorded/08_agent_sft_scaling_12_02_training_interval_summary.csv,4,9,displayed values
+08_agent_sft_scaling,512.ipynb,16,1,SCALING EXPERIMENT COMPARISON,results/recorded/08_agent_sft_scaling_16_01_scaling_experiment_comparison.csv,7,11,displayed values
+08_agent_sft_scaling,512.ipynb,16,3,PER-CLASS ACCURACY,results/recorded/08_agent_sft_scaling_16_03_per_class_accuracy.csv,8,5,displayed values
+08_agent_sft_scaling,512.ipynb,16,5,CONFUSION MATRIX: sft_128,results/recorded/08_agent_sft_scaling_16_05_confusion_matrix_sft_128.csv,8,7,displayed values
+08_agent_sft_scaling,512.ipynb,16,7,CONFUSION MATRIX: sft_256,results/recorded/08_agent_sft_scaling_16_07_confusion_matrix_sft_256.csv,8,6,displayed values
+08_agent_sft_scaling,512.ipynb,16,9,CONFUSION MATRIX: sft_384,results/recorded/08_agent_sft_scaling_16_09_confusion_matrix_sft_384.csv,8,6,displayed values
+08_agent_sft_scaling,512.ipynb,16,11,CONFUSION MATRIX: sft_512,results/recorded/08_agent_sft_scaling_16_11_confusion_matrix_sft_512.csv,8,7,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,7,2,Feature matrix summary,results/recorded/09_structured_features_and_teacher_07_02_feature_matrix_summary.txt,0,0,"recorded text, progress/debug omitted"
+09_structured_features_and_teacher,feature_extraction.ipynb,7,3,Missingness,results/recorded/09_structured_features_and_teacher_07_03_missingness.csv,15,4,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,1,TRAINING: logistic_regression,results/recorded/09_structured_features_and_teacher_08_01_training_logistic_regression.csv,8,9,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,3,TRAINING: random_forest,results/recorded/09_structured_features_and_teacher_08_03_training_random_forest.csv,8,9,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,5,TRAINING: catboost,results/recorded/09_structured_features_and_teacher_08_05_training_catboost.csv,8,9,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,7,CLASSIFIER COMPARISON,results/recorded/09_structured_features_and_teacher_08_07_classifier_comparison.csv,3,7,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,9,PER-CLASS ACCURACY,results/recorded/09_structured_features_and_teacher_08_09_per_class_accuracy.csv,8,4,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,8,11,TOP 20 CATBOOST FEATURES,results/recorded/09_structured_features_and_teacher_08_11_top_20_catboost_features.csv,20,3,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,10,2,Teacher test metrics,results/recorded/09_structured_features_and_teacher_10_02_teacher_test_metrics.csv,10,2,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,10,4,Confusion matrix,results/recorded/09_structured_features_and_teacher_10_04_confusion_matrix.csv,8,9,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,10,6,Per-class accuracy,results/recorded/09_structured_features_and_teacher_10_06_per_class_accuracy.csv,8,4,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,11,0,Teacher distribution summary,results/recorded/09_structured_features_and_teacher_11_00_teacher_distribution_summary.txt,0,0,"recorded text, progress/debug omitted"
+09_structured_features_and_teacher,feature_extraction.ipynb,12,1,Temperature scaling summary,results/recorded/09_structured_features_and_teacher_12_01_temperature_scaling_summary.csv,6,6,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,22,3,Token length summary,results/recorded/09_structured_features_and_teacher_22_03_token_length_summary.csv,2,9,displayed values
+09_structured_features_and_teacher,feature_extraction.ipynb,22,5,Class distribution,results/recorded/09_structured_features_and_teacher_22_05_class_distribution.csv,8,3,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,3,3,STRUCTURED INPUT BASELINE,results/recorded/10_knowledge_distillation_03_03_structured_input_baseline.csv,16,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,3,5,PREDICTION DISTRIBUTION,results/recorded/10_knowledge_distillation_03_05_prediction_distribution.csv,8,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,3,7,CONFUSION MATRIX,results/recorded/10_knowledge_distillation_03_07_confusion_matrix.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,3,9,PER-CLASS ACCURACY,results/recorded/10_knowledge_distillation_03_09_per_class_accuracy.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,3,11,TEACHER-STUDENT COMPARISON,results/recorded/10_knowledge_distillation_03_11_teacher_student_comparison.csv,4,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,4,1,GPU benchmark,results/recorded/10_knowledge_distillation_04_01_gpu_benchmark.csv,2,12,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,5,3,Hard epoch summary,results/recorded/10_knowledge_distillation_05_03_hard_epoch_summary.csv,27,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,5,7,KD epoch summary,results/recorded/10_knowledge_distillation_05_07_kd_epoch_summary.csv,27,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,5,11,First-epoch validation learning curve,results/recorded/10_knowledge_distillation_05_11_first_epoch_validation_learning_curve.csv,10,10,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,6,1,Per-class accuracy,results/recorded/10_knowledge_distillation_06_01_per_class_accuracy.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,6,5,Hard confusion,results/recorded/10_knowledge_distillation_06_05_hard_confusion.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,6,7,KD confusion,results/recorded/10_knowledge_distillation_06_07_kd_confusion.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,6,9,Paired comparisons,results/recorded/10_knowledge_distillation_06_09_paired_comparisons.csv,6,10,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,6,11,Knowledge retention,results/recorded/10_knowledge_distillation_06_11_knowledge_retention.csv,5,8,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,10,5,Hard multi-epoch summary,results/recorded/10_knowledge_distillation_10_05_hard_multi_epoch_summary.csv,20,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,10,11,KD multi-epoch summary,results/recorded/10_knowledge_distillation_10_11_kd_multi_epoch_summary.csv,20,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,10,15,Complete learning curves,results/recorded/10_knowledge_distillation_10_15_complete_learning_curves.csv,26,11,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,1,Per-class accuracy,results/recorded/10_knowledge_distillation_11_01_per_class_accuracy.csv,8,7,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,3,Hard confusion,results/recorded/10_knowledge_distillation_11_03_hard_confusion.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,5,KD confusion,results/recorded/10_knowledge_distillation_11_05_kd_confusion.csv,8,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,7,Paired comparison,results/recorded/10_knowledge_distillation_11_07_paired_comparison.csv,6,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,9,Confidence analysis,results/recorded/10_knowledge_distillation_11_09_confidence_analysis.csv,2,9,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,11,11,Knowledge transfer,results/recorded/10_knowledge_distillation_11_11_knowledge_transfer.csv,2,6,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,14,3,Hard final optimization,results/recorded/10_knowledge_distillation_14_03_hard_final_optimization.csv,21,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,14,7,KD final optimization,results/recorded/10_knowledge_distillation_14_07_kd_final_optimization.csv,21,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,14,11,Final optimization learning curves,results/recorded/10_knowledge_distillation_14_11_final_optimization_learning_curves.csv,10,10,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,15,1,Frozen hard student,results/recorded/10_knowledge_distillation_15_01_frozen_hard_student.csv,17,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,15,3,Frozen KD student,results/recorded/10_knowledge_distillation_15_03_frozen_kd_student.csv,17,2,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,15,5,Validation per-class results,results/recorded/10_knowledge_distillation_15_05_validation_per_class_results.csv,8,7,displayed values
+10_knowledge_distillation,knowledge_distillation.ipynb,15,7,Validation confidence,results/recorded/10_knowledge_distillation_15_07_validation_confidence.csv,2,10,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,22,3,Recovered teacher test summary,results/recorded/11_official_test_evaluation_22_03_recovered_teacher_test_summary.txt,0,0,"recorded text, progress/debug omitted"
+11_official_test_evaluation,knowledge_distillation.ipynb,23,3,Test dataset summary,results/recorded/11_official_test_evaluation_23_03_test_dataset_summary.csv,8,2,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,24,5,Hard test metrics,results/recorded/11_official_test_evaluation_24_05_hard_test_metrics.csv,25,2,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,24,7,Hard confusion,results/recorded/11_official_test_evaluation_24_07_hard_confusion.csv,8,9,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,24,11,KD test metrics,results/recorded/11_official_test_evaluation_24_11_kd_test_metrics.csv,25,2,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,24,13,KD confusion,results/recorded/11_official_test_evaluation_24_13_kd_confusion.csv,8,9,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,24,15,Official test comparison,results/recorded/11_official_test_evaluation_24_15_official_test_comparison.csv,10,3,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,25,1,Paired comparisons,results/recorded/11_official_test_evaluation_25_01_paired_comparisons.csv,3,10,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,25,4,Calibration and confidence,results/recorded/11_official_test_evaluation_25_04_calibration_and_confidence.csv,11,4,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,25,6,Per-class paired analysis,results/recorded/11_official_test_evaluation_25_06_per_class_paired_analysis.csv,8,8,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,25,8,Knowledge retention,results/recorded/11_official_test_evaluation_25_08_knowledge_retention.csv,6,3,displayed values
+11_official_test_evaluation,knowledge_distillation.ipynb,26,0,Probability normalization audit,results/recorded/11_official_test_evaluation_26_00_probability_normalization_audit.csv,3,8,displayed values

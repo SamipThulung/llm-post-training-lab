@@ -1,0 +1,16 @@
+Index,SFT_reference,GRPO_step_100,delta
+teacher_forced_correct,0.400000,0.404167,0.004167
+restricted_correct,0.400000,0.404167,0.004167
+top_1_correct,0.400000,0.404167,0.004167
+top_2_correct,0.525000,0.520833,-0.004167
+top_3_correct,0.625000,0.641667,0.016667
+full_correct_class_probability,0.386827,0.388261,0.001434
+correct_class_probability,0.386891,0.388332,0.001441
+correct_class_rank,2.758333,2.770833,0.012500
+full_cross_entropy,1.324207,1.372534,0.048327
+restricted_cross_entropy,1.323861,1.372152,0.048291
+class_probability_mass,0.999654,0.999619,-0.000035
+class_entropy,1.331814,1.263369,-0.068445
+logit_margin,2.282812,2.171875,-0.110937
+sft_loss,0.189174,0.196078,0.006905
+format_loss,0.000001,0.000002,0.000001

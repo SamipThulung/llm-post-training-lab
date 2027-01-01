@@ -1,0 +1,9 @@
+count    240.0
+mean       7.0
+std        0.0
+min        7.0
+25%        7.0
+50%        7.0
+75%        7.0
+max        7.0
+Name: completion_length, dtype: float64

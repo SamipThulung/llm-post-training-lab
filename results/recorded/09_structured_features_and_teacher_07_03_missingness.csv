@@ -1,0 +1,16 @@
+Index,train_missing,val_missing,train_missing_fraction
+coverage__mean_rsrp_beyond_1km,1872,208,0.866667
+pci__strongest_matching_neighbor_rsrp,1510,169,0.699074
+pci__mean_matching_neighbor_rsrp,1510,169,0.699074
+pci__mean_throughput_with_match,1510,169,0.699074
+neighbor__mean_separated_comparable_distance_km,1099,108,0.508796
+neighbor__mean_tp_with_stronger_neighbor,990,100,0.458333
+neighbor__mean_positive_signal_advantage_db,990,100,0.458333
+pci__mean_throughput_without_match,203,23,0.093981
+coverage__low_tp_mean_serving_rsrp,3,0,0.001389
+coverage__low_tp_mean_distance_km,3,0,0.001389
+resource__low_throughput_mean_rb,3,0,0.001389
+speed__low_throughput_mean_speed,3,0,0.001389
+coverage__low_tp_mean_mechanical_downtilt,3,0,0.001389
+coverage__mean_mechanical_downtilt,0,0,0.000000
+coverage__max_mechanical_downtilt,0,0,0.000000

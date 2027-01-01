@@ -1,0 +1,7 @@
+Index,value
+demonstrations,1.280000e+02
+supervised_turns,8.960000e+02
+supervised_action_tokens,8.064000e+03
+total_processed_tokens,2.957695e+06
+max_sequence_length,4.190000e+03
+supervised_token_fraction,2.726447e-03

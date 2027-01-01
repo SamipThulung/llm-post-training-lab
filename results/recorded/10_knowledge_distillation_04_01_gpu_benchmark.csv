@@ -1,0 +1,3 @@
+Index,batch_size,status,mean_step_time,std_step_time,samples_per_second,tokens_per_second,peak_memory_gib,peak_reserved_gib,updates_per_epoch,estimated_epoch_minutes,estimated_both_experiments_minutes
+0,4,success,1.098515,0.020686,3.641278,3453.570007,19.619851,20.203125,540,9.886639,19.773278
+1,8,success,2.164414,0.037993,3.696151,3522.801077,36.238515,41.392578,270,9.739863,19.479726

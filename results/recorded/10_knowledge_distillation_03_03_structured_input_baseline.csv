@@ -1,0 +1,17 @@
+Index,value
+num_samples,240.000000
+diagnostic_accuracy,0.200000
+macro_f1,0.144660
+teacher_accuracy,0.975000
+teacher_agreement,0.200000
+hard_loss,2.811935
+kd_loss,7.772673
+student_confidence,0.204866
+teacher_confidence,0.968673
+dominant_prediction_fraction,0.420833
+unique_predictions,4.000000
+mean_prompt_length,953.358333
+temperature,2.000000
+evaluation_time_seconds,21.475026
+wall_time_seconds,21.477380
+peak_memory_gib,4.020185

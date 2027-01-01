@@ -1,0 +1,9 @@
+Index,value
+num_samples,864.000000
+unique_tokenized_inputs,864.000000
+mean_prompt_length,953.195602
+min_prompt_length,918.000000
+max_prompt_length,987.000000
+total_input_tokens,823561.000000
+training_overlap,0.000000
+validation_overlap,0.000000

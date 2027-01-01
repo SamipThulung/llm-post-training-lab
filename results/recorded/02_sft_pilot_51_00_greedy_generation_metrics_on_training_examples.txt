@@ -1,0 +1,7 @@
+diagnostic_accuracy       1.0
+strict_accuracy           1.0
+format_accuracy           1.0
+mean_completion_length    7.0
+eos_rate                  1.0
+unique_predictions        8.0
+dtype: float64

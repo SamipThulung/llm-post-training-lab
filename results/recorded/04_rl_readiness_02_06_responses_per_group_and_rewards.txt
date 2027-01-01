@@ -1,0 +1,17 @@
+=== CORRECT RESPONSES PER GROUP ===
+correct_count
+0    15
+1    22
+2    11
+3    10
+4     1
+5     1
+8    20
+Name: count, dtype: int64
+
+=== REWARD DISTRIBUTION ===
+reward
+0.0      1
+0.1    396
+1.1    243
+Name: count, dtype: int64

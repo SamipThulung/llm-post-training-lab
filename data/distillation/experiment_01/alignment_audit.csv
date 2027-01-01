@@ -1,0 +1,3 @@
+dataset,num_samples,num_features,unique_question_hashes,max_feature_difference,max_teacher_logit_difference,labels_verified,tokenized_inputs_verified,teacher_supervision_verified
+train,2160,64,2160,0.0,0.0,True,True,True
+validation,240,64,240,0.0,0.0,True,True,True

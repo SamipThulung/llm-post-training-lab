@@ -1,0 +1,8 @@
+Index,diagnostic_accuracy,macro_f1,tool_usage_rate,all_tools_rate,mean_tool_calls,mean_repeated_tools,termination_rate,invalid_action_rate,mean_action_tokens,evaluation_time_seconds
+single_turn_sft,0.375000,0.285714,0.0,0.0,0.0,0.0,1.0,0.0,7.0,35.966093
+original_sft_128,0.437500,0.366288,1.0,1.0,6.0,0.0,1.0,0.0,63.0,326.482528
+original_agent_grpo,0.375000,0.285714,1.0,1.0,6.0,0.0,1.0,0.0,63.0,339.970973
+sft_128,0.390625,0.331465,1.0,1.0,6.0,0.0,1.0,0.0,63.0,333.796011
+sft_256,0.375000,0.287037,1.0,1.0,6.0,0.0,1.0,0.0,63.0,332.990892
+sft_384,0.390625,0.325893,1.0,1.0,6.0,0.0,1.0,0.0,63.0,326.720216
+sft_512,0.375000,0.337520,1.0,1.0,6.0,0.0,1.0,0.0,63.0,331.577564

@@ -1,0 +1,4 @@
+Index,model_a,model_b,both_correct,both_wrong,a_only_correct,b_only_correct,discordant_samples,accuracy_difference_pp,mcnemar_exact_p_value
+0,hard,kd,746,83,21,14,35,0.810185,3.105047e-01
+1,teacher,hard,751,25,72,16,88,6.481481,1.191523e-09
+2,teacher,kd,741,22,82,19,101,7.291667,1.658772e-10

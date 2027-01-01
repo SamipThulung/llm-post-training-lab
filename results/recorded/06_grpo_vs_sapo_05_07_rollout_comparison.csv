@@ -1,0 +1,7 @@
+Index,GRPO,SAPO
+mean_reward,0.350000,0.350000
+reward_std,0.433013,0.433013
+diagnostic_accuracy,0.250000,0.250000
+format_accuracy,1.000000,1.000000
+num_responses,8.000000,8.000000
+mean_completion_length,7.000000,7.000000

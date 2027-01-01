@@ -1,0 +1,9 @@
+Index,format_accuracy,mean_completion_length,max_completion_length
+count,100.0,100.0,100.0
+mean,1.0,7.0,7.0
+std,0.0,0.0,0.0
+min,1.0,7.0,7.0
+25%,1.0,7.0,7.0
+50%,1.0,7.0,7.0
+75%,1.0,7.0,7.0
+max,1.0,7.0,7.0

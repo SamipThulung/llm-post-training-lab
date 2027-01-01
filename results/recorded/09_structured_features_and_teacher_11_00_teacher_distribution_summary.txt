@@ -1,0 +1,9 @@
+=== TEACHER VERIFICATION ===
+Training logits: (2160, 8)
+Validation logits: (240, 8)
+Training mean confidence: 0.9669223938670379
+Validation mean confidence: 0.9686733668600186
+Training log loss: 0.06351827317599361
+Validation log loss: 0.09342952230623387
+
+=== TEACHER PROBABILITY EXAMPLES ===
