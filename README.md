@@ -178,7 +178,7 @@ gcloud storage cp --recursive checkpoints/ gs://llm_model_samip/
 
 gcloud storage cp --recursive \
     gs://llm_model_samip/checkpoints/ \
-    /workspace/ReasoningPostTraining
+    /workspace/llm-post-training-lab
 
 
 
